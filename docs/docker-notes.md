@@ -88,8 +88,9 @@ waiting for server to start....2027-03-03 18:24:56.498 UTC [41] LOG:  starting P
 2027-03-03 18:24:56.502 UTC [41] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
 2027-03-03 18:24:56.511 UTC [44] LOG:  database system was shut down at 2026-03-03 18:24:59 UTC
 2027-03-03 18:24:56.519 UTC [41] LOG:  database system is ready to accept connections
-
+docker stop ... 
 pg-prework
+docker restart ...
 pg-prework
 The files belonging to this database system will be owned by user "postgres".
 This user must also own the server process.
